@@ -1,0 +1,19 @@
+{
+  "name": "시크릿 볼트 - 보안 비밀번호 금고",
+  "short_name": "시크릿볼트",
+  "description": "서버 없이 내 기기에만 AES-256으로 암호화 보관되는 오프라인 비밀번호 금고",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
