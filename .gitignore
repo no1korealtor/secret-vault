@@ -1,0 +1,19 @@
+# Private signing keys & release secrets (NEVER commit!)
+release-keys/
+*.jks
+*.keystore
+keystore.properties
+
+# Local build outputs & transfer archives
+*.apk
+*.aab
+*.zip
+store-release/
+
+# Android Gradle build artifacts
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+android-app/.idea/
+android-app/*.iml
